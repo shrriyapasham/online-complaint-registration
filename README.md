@@ -196,7 +196,7 @@ Online-complaint-registration/
 ### Clone Repository
 
 ```bash
-git clone https://github.com/sathvik89/Online-complaint-registration.git
+git clone https://github.com/shrriyapasham/Online-complaint-registration.git
 cd Online-complaint-registration
 ```
 
